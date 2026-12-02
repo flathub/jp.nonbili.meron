@@ -988,6 +988,13 @@
     },
     {
         "type": "file",
+        "url": "https://registry.yarnpkg.com/uqr/-/uqr-0.1.3.tgz",
+        "sha512": "d2b8c4f221097b86264fd4ce870b19b6a08c44b7390d7654236504614520eb78a4064aaa13911859a2347ad15eff9294726718c0b8a1d91343d64abe86b5095c",
+        "dest-filename": "uqr-0.1.3.tgz",
+        "dest": "flatpak-node/yarn-mirror"
+    },
+    {
+        "type": "file",
         "url": "https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.6.0.tgz",
         "sha512": "3e9e864b018ffcdacf22bc551402243907b2c3c9457a73878a34169144eb0efac5e002eaca53f60bf28291e4bd76950cdcabd84508676b9bedec82fde7e650f7",
         "dest-filename": "use-sync-external-store-1.6.0.tgz",
