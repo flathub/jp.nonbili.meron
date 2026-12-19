@@ -8,8 +8,8 @@
     {
         "type": "git",
         "url": "https://github.com/nonbili/imap-proto",
-        "commit": "c0558c74126cc211067226784ac5ffa340f24300",
-        "dest": "flatpak-cargo/git/imap-proto-c0558c7"
+        "commit": "149810cdcbadbf49b5c3ab65eb4a82ac6beb4c8a",
+        "dest": "flatpak-cargo/git/imap-proto-149810c"
     },
     {
         "type": "archive",
@@ -2645,7 +2645,7 @@
     {
         "type": "shell",
         "commands": [
-            "cp -r --reflink=auto \"flatpak-cargo/git/imap-proto-c0558c7/imap-proto\" \"cargo/vendor/imap-proto\""
+            "cp -r --reflink=auto \"flatpak-cargo/git/imap-proto-149810c/imap-proto\" \"cargo/vendor/imap-proto\""
         ]
     },
     {
@@ -7290,7 +7290,7 @@
     },
     {
         "type": "inline",
-        "contents": "[source.vendored-sources]\ndirectory = \"cargo/vendor\"\n\n[source.crates-io]\nreplace-with = \"vendored-sources\"\n\n[source.\"https://github.com/nonbili/async-imap\"]\ngit = \"https://github.com/nonbili/async-imap\"\nreplace-with = \"vendored-sources\"\nrev = \"d04be74\"\n\n[source.\"https://github.com/nonbili/imap-proto\"]\ngit = \"https://github.com/nonbili/imap-proto\"\nreplace-with = \"vendored-sources\"\nrev = \"c0558c7\"\n",
+        "contents": "[source.vendored-sources]\ndirectory = \"cargo/vendor\"\n\n[source.crates-io]\nreplace-with = \"vendored-sources\"\n\n[source.\"https://github.com/nonbili/async-imap\"]\ngit = \"https://github.com/nonbili/async-imap\"\nreplace-with = \"vendored-sources\"\nrev = \"d04be74\"\n\n[source.\"https://github.com/nonbili/imap-proto\"]\ngit = \"https://github.com/nonbili/imap-proto\"\nreplace-with = \"vendored-sources\"\nrev = \"149810c\"\n",
         "dest": "cargo",
         "dest-filename": "config"
     }
