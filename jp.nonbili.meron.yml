@@ -26,6 +26,7 @@ modules:
         CARGO_NET_OFFLINE: 'true'
         GOPATH: /run/build/meron/go
         GOFLAGS: -mod=vendor
+        GOTOOLCHAIN: local
     build-commands:
       - cargo build --offline --locked --release --manifest-path meron-core/Cargo.toml
       - mkdir -p desktop/build/sidecar
@@ -40,8 +41,8 @@ modules:
       - install -Dm644 metadata/flatpak/jp.nonbili.meron.png /app/share/icons/hicolor/512x512/apps/jp.nonbili.meron.png
     sources:
       - type: archive
-        url: https://github.com/nonbili/meron/archive/refs/tags/v0.6.8.tar.gz
-        sha256: dc5fbb8a3ccc2840a7f5dd5dd8aa67dd6e6d30a4565abe77d92d22949a44748f
+        url: https://github.com/nonbili/meron/archive/refs/tags/v0.6.9.tar.gz
+        sha256: d848ec6ab8bb5b5ee0d301ac31eb96bfe06888449746d46cec4e23b47497a148
 
       - type: archive
         url: https://github.com/oven-sh/bun/releases/download/bun-v1.3.1/bun-linux-x64.zip
