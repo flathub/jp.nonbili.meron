@@ -1464,6 +1464,13 @@
     },
     {
         "type": "file",
+        "url": "https://registry.yarnpkg.com/lottie-web/-/lottie-web-5.13.0.tgz#441d3df217cc8ba302338c3f168e1a3af0f221d3",
+        "sha512": "fa07c15e5eacc5730f7bcb4a426eeaccb9d4cb90d43c93ca232447c2da42a725046231d84490bfe608d4bdd92e3b673726596b3ed1d71f950924af0b458979c9",
+        "dest-filename": "lottie-web-5.13.0.tgz",
+        "dest": "flatpak-node/yarn-mirror"
+    },
+    {
+        "type": "file",
         "url": "https://registry.yarnpkg.com/mdast-util-from-markdown/-/mdast-util-from-markdown-2.1.0.tgz#a92a9130c95e0e137e7cffaf85588a7da9e4bda6",
         "sha512": "2912e098f68fd87d6e9766e9a0990e4bef6901c0c0023f4dbb59aa2e787c34b7891b9b65be3e364c7f343c8181a513969515cb934943ad636e642172fedb01e0",
         "dest-filename": "mdast-util-from-markdown-2.1.0.tgz",
