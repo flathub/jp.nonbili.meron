@@ -41,8 +41,8 @@ modules:
       - install -Dm644 metadata/flatpak/jp.nonbili.meron.png /app/share/icons/hicolor/512x512/apps/jp.nonbili.meron.png
     sources:
       - type: archive
-        url: https://github.com/nonbili/meron/archive/refs/tags/v0.7.1.tar.gz
-        sha256: 32e2d4ead1bb5056384d366a8849cc16da48fc3e9a3f68b318e9e006717652e3
+        url: https://github.com/nonbili/meron/archive/refs/tags/v0.7.2.tar.gz
+        sha256: eed9bd8dfa0c8b960a1b686cb13d92ba3cacc142018ccbb25d8a7da0963b6da2
 
       - type: archive
         url: https://github.com/oven-sh/bun/releases/download/bun-v1.3.1/bun-linux-x64.zip
